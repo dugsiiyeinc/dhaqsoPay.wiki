@@ -1,0 +1,1 @@
+© 2024 [Dugsiiye](https://www.dugsiiye.com/). Licensed under the [MIT License](https://github.com/dugsiiyeinc/dhaqsoPay/blob/main/LICENSE).
